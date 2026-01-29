@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <title>Frontend Mentor | Sunnyside agency landing page</title>
+</head>
+<style>
+  body{
+    padding: 0%;
+    margin: 0%;
+    color: white;
+    min-height: 700px;
+  }
+  .container{
+    background-image: url("images/desktop/image-header.jpg");
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+  }
+  .top{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 25px;
+  }
+  .right{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+  }
+  .smth{
+    display: flex;
+    justify-content: center;  
+    margin-top: 70px;
+    font-size: 25px;
+  }
+  .hambur{
+    display: none;
+  }
+  .box{
+    display: none;
+  }
+  @media screen and (max-width:500px) {
+  .right{
+    display: none;
+  }
+
+  .hambur{
+    display: block;
+  }
+
+  .box{
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 300px;
+    height: 200px;
+    font-size: 25px;
+    gap: 10px;
+    color: gray;
+    margin: 0 auto;
+  }
+
+  .hidden{
+    display: none;
+  }
+}
+
+</style>
+<body>
+  <div class="container">
+    <div class="top">
+      <img src="images/logo.svg">
+      <img class="hambur" src="hamburger.png" style="width:40px;height: 40px;">
+      <div class="right">
+        <span>About</span>
+        <span>Services</span>
+        <span>Projects</span>
+        <span style="background-color: white; color: black; padding: 8px; border-radius: 45px;">Contact</span>
+      </div>
+    </div>
+    <div class="box">
+        <span>About</span>
+        <span>Services</span>
+        <span>Projects</span>
+        <span style="background-color: yellow; color: black; padding: 8px; border-radius: 45px;">Contact</span>
+      </div>
+    <div class="smth">
+      <h1>WE ARE CREATIVES</h1>
+    </div>
+  </div>
+  
+  <script>
+    const button = document.querySelector(".hambur")
+    const box = document.querySelector(".box");
+    button.addEventListener("click", function(){
+      box.classList.toggle("hidden");
+    });
+
+  </script>
+</body>
+</html>
